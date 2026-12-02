@@ -3,6 +3,7 @@
 export const CUISINES = [
   "American",
   "Chinese",
+  "Caribbean",
   "Ethiopian",
   "Indian",
   "Italian",
