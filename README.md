@@ -18,3 +18,4 @@ To try it on your phone: run `npm run dev -- -H 0.0.0.0`, then open
 - [ ] 3. Full loop with polling
 - [ ] 4. Deploy and install as a PWA
 - [ ] 5. Push notifications (v2)
+# imhungry
